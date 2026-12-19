@@ -1,0 +1,14 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "createas:fine_obsidian_dust"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "item": "createas:very_fine_obsidian_dust"
+    }
+  ]
+}
