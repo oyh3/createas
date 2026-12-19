@@ -19,10 +19,13 @@ public class CreateAS {
             DeferredRegister.create(ForgeRegistries.ITEMS, MODID);
 
     public static final RegistryObject<Item> FINE_OBSIDIAN_DUST =
-            ITEMS.register("fine_obsidian_dust", CreateAS::foilItem);
+            ITEMS.register("fine_obsidian_dust", () -> foilItem(new Item.Properties()));
 
     public static final RegistryObject<Item> VERY_FINE_OBSIDIAN_DUST =
-            ITEMS.register("very_fine_obsidian_dust", CreateAS::foilItem);
+            ITEMS.register("very_fine_obsidian_dust", () -> foilItem(new Item.Properties()));
+
+    public static final RegistryObject<Item> OBSIDIAN_BUCKET =
+            ITEMS.register("obsidian_bucket", () -> foilItem(new Item.Properties().stacksTo(1)));
 
     // No-arg constructor keeps compatibility with Forge 47.1.x - 47.4.x on MC 1.20.1.
     @SuppressWarnings("removal")
@@ -32,8 +35,8 @@ public class CreateAS {
         modEventBus.addListener(this::addCreative);
     }
 
-    private static Item foilItem() {
-        return new Item(new Item.Properties()) {
+    private static Item foilItem(Item.Properties properties) {
+        return new Item(properties) {
             @Override
             public boolean isFoil(ItemStack stack) {
                 return true;
@@ -45,6 +48,7 @@ public class CreateAS {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             event.accept(FINE_OBSIDIAN_DUST);
             event.accept(VERY_FINE_OBSIDIAN_DUST);
+            event.accept(OBSIDIAN_BUCKET);
         }
     }
 }

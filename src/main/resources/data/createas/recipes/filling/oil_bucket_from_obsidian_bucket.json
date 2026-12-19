@@ -2,7 +2,7 @@
   "type": "create:filling",
   "ingredients": [
     {
-      "item": "createas:very_fine_obsidian_dust"
+      "item": "createas:obsidian_bucket"
     },
     {
       "amount": 1000,
