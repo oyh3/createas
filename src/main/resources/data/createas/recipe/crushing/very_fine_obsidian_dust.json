@@ -5,10 +5,10 @@
       "item": "createas:fine_obsidian_dust"
     }
   ],
-  "processingTime": 250,
+  "processing_time": 250,
   "results": [
     {
-      "item": "createas:very_fine_obsidian_dust"
+      "id": "createas:very_fine_obsidian_dust"
     }
   ]
 }

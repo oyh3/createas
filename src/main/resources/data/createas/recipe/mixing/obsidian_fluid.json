@@ -2,17 +2,16 @@
   "type": "create:mixing",
   "ingredients": [
     {
-      "item": "createas:very_fine_obsidian_dust"
+      "item": "createas:fine_obsidian_dust"
     },
     {
-      "amount": 1000,
-      "fluid": "minecraft:lava"
+      "item": "createas:very_fine_obsidian_dust"
     }
   ],
   "results": [
     {
       "amount": 1000,
-      "fluid": "ad_astra:oil"
+      "id": "createas:obsidian_fluid"
     }
   ]
 }

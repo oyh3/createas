@@ -5,13 +5,14 @@
       "item": "createas:obsidian_bucket"
     },
     {
+      "type": "neoforge:single",
       "amount": 1000,
       "fluid": "minecraft:lava"
     }
   ],
   "results": [
     {
-      "item": "ad_astra:oil_bucket"
+      "id": "ad_astra:oil_bucket"
     }
   ]
 }

@@ -5,10 +5,10 @@
       "item": "create:powdered_obsidian"
     }
   ],
-  "processingTime": 250,
+  "processing_time": 250,
   "results": [
     {
-      "item": "createas:fine_obsidian_dust"
+      "id": "createas:fine_obsidian_dust"
     }
   ]
 }
