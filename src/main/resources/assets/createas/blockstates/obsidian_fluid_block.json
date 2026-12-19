@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "createas:block/obsidian_fluid_block"
+    }
+  }
+}

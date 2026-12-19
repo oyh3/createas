@@ -1,5 +1,7 @@
 {
   "item.createas.fine_obsidian_dust": "고운 흑요석 가루",
   "item.createas.very_fine_obsidian_dust": "매우 고운 흑요석 가루",
-  "item.createas.obsidian_bucket": "흑요석 양동이"
+  "item.createas.obsidian_bucket": "흑요석 양동이",
+  "fluid_type.createas.obsidian_fluid": "액체 흑요석",
+  "block.createas.obsidian_fluid_block": "액체 흑요석"
 }

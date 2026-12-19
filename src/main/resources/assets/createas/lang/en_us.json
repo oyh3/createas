@@ -1,5 +1,7 @@
 {
   "item.createas.fine_obsidian_dust": "Fine Obsidian Dust",
   "item.createas.very_fine_obsidian_dust": "Very Fine Obsidian Dust",
-  "item.createas.obsidian_bucket": "Obsidian Bucket"
+  "item.createas.obsidian_bucket": "Obsidian Bucket",
+  "fluid_type.createas.obsidian_fluid": "Liquid Obsidian",
+  "block.createas.obsidian_fluid_block": "Liquid Obsidian"
 }
