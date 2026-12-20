@@ -3,5 +3,18 @@
   "item.createas.very_fine_obsidian_dust": "매우 고운 흑요석 가루",
   "item.createas.obsidian_bucket": "흑요석 양동이",
   "fluid_type.createas.obsidian_fluid": "액체 흑요석",
-  "block.createas.obsidian_fluid_block": "액체 흑요석"
+  "block.createas.obsidian_fluid_block": "액체 흑요석",
+  "createas.ponder.train_building_guide.header": "기차 제작 종합 가이드",
+  "createas.ponder.train_building_guide.text_1": "철로를 깔고 바로 옆에 기차역(Train Station)을 설치하세요.",
+  "createas.ponder.train_building_guide.text_2": "기차역에서 '새 기차 만들기' 모드를 켠 뒤 철로 위에 대차(Bogey)를 배치하세요.",
+  "createas.ponder.train_building_guide.text_3": "대차 위에 기차 케이스(Train Casing)로 차체 골격을 만드세요.",
+  "createas.ponder.train_building_guide.text_4": "진행 방향을 향해 기차 조작기(Controls)와 좌석을 설치하고, 초강력 접착제(Super Glue)로 전체를 묶으세요.",
+  "createas.ponder.train_building_guide.text_5": "양방향 운행이 필요하면 반대 방향으로도 기차 조작기를 하나 더 추가하세요.",
+  "createas.ponder.train_building_guide.text_6": "기차역에서 '기차 조립'을 누른 뒤, 운전자에게 시간표(Schedule)를 주면 자동 운행됩니다.",
+  "createas.ponder.crn_integration_guide.header": "레일스 네비게이터(CRN) 전광판 연동",
+  "createas.ponder.crn_integration_guide.text_1": "다중 승강장은 공통 접두사로 이름을 통일하세요 (예: 중앙역_1, 중앙역_2 → 중앙역_*로 묶음).",
+  "createas.ponder.crn_integration_guide.text_2": "기차역에 디스플레이 링크(Display Link)를 붙이고 CRN 고급 전광판(Advanced Display)에 연결하세요.",
+  "createas.ponder.crn_integration_guide.text_3": "전광판을 우클릭해 정적 텍스트, 승강장 안내, 행선지, 출발 시간표(Departure Board) 모드를 선택하세요.",
+  "createas.ponder.crn_integration_guide.text_4": "핵심: 시간표대로 기차를 최소 1바퀴 + 1~2개 역 주행시켜야 CRN이 이동 시간을 학습해 전광판에 표시됩니다.",
+  "createas.ponder.crn_integration_guide.text_5": "시간표에서 노선(Train Line)·색상을 지정하고 화물 열차는 블랙리스트로 제외하세요. 휴대용 내비게이터로 경로를 확인할 수 있습니다."
 }

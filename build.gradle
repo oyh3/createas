@@ -27,7 +27,7 @@ sourceSets.main.resources {
 }
 
 repositories {
-    // Add here additional repositories if required by some of the dependencies below.
+    maven { url = 'https://maven.createmod.net' }
 }
 
 base {
@@ -116,7 +116,7 @@ configurations {
 }
 
 dependencies {
-    // Example optional mod dependency with JEI
+    compileOnly "net.createmod.ponder:Ponder-NeoForge-${minecraft_version}:1.0.69"
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
     // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"
     // compileOnly "mezz.jei:jei-${mc_version}-neoforge-api:${jei_version}"

@@ -3,5 +3,18 @@
   "item.createas.very_fine_obsidian_dust": "Very Fine Obsidian Dust",
   "item.createas.obsidian_bucket": "Obsidian Bucket",
   "fluid_type.createas.obsidian_fluid": "Liquid Obsidian",
-  "block.createas.obsidian_fluid_block": "Liquid Obsidian"
+  "block.createas.obsidian_fluid_block": "Liquid Obsidian",
+  "createas.ponder.train_building_guide.header": "Building a Train (Complete Guide)",
+  "createas.ponder.train_building_guide.text_1": "Lay Tracks and place a Train Station beside the rail.",
+  "createas.ponder.train_building_guide.text_2": "Enter Create New Train mode at the Station and place Bogeys on the track.",
+  "createas.ponder.train_building_guide.text_3": "Build the frame with Train Casing on top of the Bogeys.",
+  "createas.ponder.train_building_guide.text_4": "Add Train Controls and a Seat facing the travel direction. Glue all blocks with Super Glue.",
+  "createas.ponder.train_building_guide.text_5": "Add Controls facing the opposite way for two-way trains.",
+  "createas.ponder.train_building_guide.text_6": "Click Assemble Train at the Station, then give a driver a Train Schedule to automate.",
+  "createas.ponder.crn_integration_guide.header": "Create Railways Navigator Setup",
+  "createas.ponder.crn_integration_guide.text_1": "Name multi-platform stations with a shared prefix (e.g. Central_1, Central_2) to group via Central_*.",
+  "createas.ponder.crn_integration_guide.text_2": "Place a Display Link on the Station and link it to CRN Advanced Displays.",
+  "createas.ponder.crn_integration_guide.text_3": "Right-click the Display to choose Static, Platform, Destination, or Departure Board mode.",
+  "createas.ponder.crn_integration_guide.text_4": "Important: let scheduled trains run at least 1 full loop + 1-2 stations so CRN records timings.",
+  "createas.ponder.crn_integration_guide.text_5": "Assign Train Lines & colors in Schedules, blacklist freight trains, and check routes with the Navigator."
 }
