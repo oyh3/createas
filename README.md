@@ -1,6 +1,6 @@
 # CreateAS (Infinite Oil & Train/CRN Ponder)
 
-Minecraft **1.21.1 (NeoForge)** addon connecting **Create** and **Ad Astra** to automate infinite oil, plus in-game **Ponder** scenes on **Train Casing** (`create:railway_casing`) for building trains and integrating **Create Railways Navigator (CRN)**.
+Minecraft **1.21.1 (NeoForge)** addon connecting **Create**, **Ad Astra**, and **Create Railways Navigator (CRN)** to automate infinite oil and add in-game **Ponder** guides on **Train Casing** (`create:railway_casing`).
 
 > The previous Forge 1.20.1 version is preserved on git tag `forge-1.20.1-v1.2.0`.
 
@@ -21,18 +21,18 @@ Minecraft **1.21.1 (NeoForge)** addon connecting **Create** and **Ad Astra** to 
 ## Train Casing Ponder (기차 케이스 분석)
 Hold `W` on **Train Casing (`create:railway_casing`)** to open two guides:
 1. **기차 제작 종합 가이드 (`train_building_guide`)**: Tracks → Station → Bogeys → Train Casing → Controls/Seat/Super Glue → Two-way setup → Assemble & Schedule
-2. **레일스 네비게이터(CRN) 전광판 연동 (`crn_integration_guide`)**: Wildcard station naming (`중앙역_*`) → Display Link + Advanced Display → Board modes → 1 loop + 1-2 stations learning requirement → Train Lines/colors/blacklist/Navigator
+2. **레일스 네비게이터(CRN) 전광판 연동 (`crn_integration_guide`)**: Uses **real CRN blocks** (`advanced_display_block`, `advanced_display`, `train_station_clock`) — Station Tags (`광역 설정 → 기차역 태그`) → Display Link + Advanced Display Block → Wrench right-click configuration (`승강장 전광판`) → On-train display (`열차 행선지` / `승객 안내용`) → 1 loop + 1-2 stations learning → Blacklist settings
 
 ## Dependencies
 - Minecraft `1.21.1`
 - NeoForge `21.1.x`
 - Create `>= 6.0` (ships Ponder)
 - Ad Astra `>= 1.16`
-- Optional: Create Railways Navigator (for the CRN displays described in the Ponder guide)
+- Create Railways Navigator `>= 0.8`
 
 ## Build
 Requires Java 21:
 ```bash
 ./gradlew build
 ```
-The final jar is produced at `build/libs/createas-2.1.0.jar`.
+The final jar is produced at `build/libs/createas-2.2.0.jar`.

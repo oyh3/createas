@@ -38,3 +38,10 @@ Infinite Ad Astra oil via Create crushing, mixing, and filling recipes using enc
     versionRange="[1.16,)"
     ordering="AFTER"
     side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="createrailwaysnavigator"
+    type="required"
+    versionRange="[0.8,)"
+    ordering="AFTER"
+    side="BOTH"

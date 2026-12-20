@@ -12,9 +12,10 @@
   "createas.ponder.train_building_guide.text_5": "Add Controls facing the opposite way for two-way trains.",
   "createas.ponder.train_building_guide.text_6": "Click Assemble Train at the Station, then give a driver a Train Schedule to automate.",
   "createas.ponder.crn_integration_guide.header": "Create Railways Navigator Setup",
-  "createas.ponder.crn_integration_guide.text_1": "Name multi-platform stations with a shared prefix (e.g. Central_1, Central_2) to group via Central_*.",
-  "createas.ponder.crn_integration_guide.text_2": "Place a Display Link on the Station and link it to CRN Advanced Displays.",
-  "createas.ponder.crn_integration_guide.text_3": "Right-click the Display to choose Static, Platform, Destination, or Departure Board mode.",
-  "createas.ponder.crn_integration_guide.text_4": "Important: let scheduled trains run at least 1 full loop + 1-2 stations so CRN records timings.",
-  "createas.ponder.crn_integration_guide.text_5": "Assign Train Lines & colors in Schedules, blacklist freight trains, and check routes with the Navigator."
+  "createas.ponder.crn_integration_guide.text_1": "Name multi-platform stations consistently, then group them under Station Tags in Navigator Global Settings.",
+  "createas.ponder.crn_integration_guide.text_2": "Place a Display Link on the Station and link it to an Advanced Display Block (plus a Train Station Clock).",
+  "createas.ponder.crn_integration_guide.text_3": "Right-click the Advanced Display with a Wrench to open settings and pick Platform Display or Departure mode.",
+  "createas.ponder.crn_integration_guide.text_4": "Mount an Advanced Display on the train and set its type to Train Destination or Passenger Information.",
+  "createas.ponder.crn_integration_guide.text_5": "Let scheduled trains run at least 1 full loop + 1-2 stations so CRN records timings for boards & Navigator.",
+  "createas.ponder.crn_integration_guide.text_6": "Use Train Blacklist and Station Blacklist in Global Settings to hide freight trains from route suggestions."
 }

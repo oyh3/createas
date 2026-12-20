@@ -12,9 +12,10 @@
   "createas.ponder.train_building_guide.text_5": "양방향 운행이 필요하면 반대 방향으로도 기차 조작기를 하나 더 추가하세요.",
   "createas.ponder.train_building_guide.text_6": "기차역에서 '기차 조립'을 누른 뒤, 운전자에게 시간표(Schedule)를 주면 자동 운행됩니다.",
   "createas.ponder.crn_integration_guide.header": "레일스 네비게이터(CRN) 전광판 연동",
-  "createas.ponder.crn_integration_guide.text_1": "다중 승강장은 공통 접두사로 이름을 통일하세요 (예: 중앙역_1, 중앙역_2 → 중앙역_*로 묶음).",
-  "createas.ponder.crn_integration_guide.text_2": "기차역에 디스플레이 링크(Display Link)를 붙이고 CRN 고급 전광판(Advanced Display)에 연결하세요.",
-  "createas.ponder.crn_integration_guide.text_3": "전광판을 우클릭해 정적 텍스트, 승강장 안내, 행선지, 출발 시간표(Departure Board) 모드를 선택하세요.",
-  "createas.ponder.crn_integration_guide.text_4": "핵심: 시간표대로 기차를 최소 1바퀴 + 1~2개 역 주행시켜야 CRN이 이동 시간을 학습해 전광판에 표시됩니다.",
-  "createas.ponder.crn_integration_guide.text_5": "시간표에서 노선(Train Line)·색상을 지정하고 화물 열차는 블랙리스트로 제외하세요. 휴대용 내비게이터로 경로를 확인할 수 있습니다."
+  "createas.ponder.crn_integration_guide.text_1": "다중 승강장 이름을 통일하고, 탐색기의 '광역 설정 → 기차역 태그'로 하나의 역으로 묶으세요.",
+  "createas.ponder.crn_integration_guide.text_2": "기차역 위에 디스플레이 링크를 설치하고 고급 전광판 블록에 연결하세요 (승강장 시계도 함께 배치 가능).",
+  "createas.ponder.crn_integration_guide.text_3": "고급 전광판을 렌치로 우클릭해 설정 메뉴를 열고, 전광판 종류를 '승강장 전광판'으로 설정하세요.",
+  "createas.ponder.crn_integration_guide.text_4": "기차 측·내부에 고급 전광판을 붙여 접착제로 묶고, 렌치로 '열차 행선지' 또는 '승객 안내용'을 선택하세요.",
+  "createas.ponder.crn_integration_guide.text_5": "핵심: 시간표대로 기차를 최소 1바퀴 + 1~2개 역 주행시켜야 전광판과 탐색기에 실시간 데이터가 표시됩니다.",
+  "createas.ponder.crn_integration_guide.text_6": "화물·특수 열차는 '광역 설정 → 기차 블랙리스트 / 기차역 블랙리스트'에서 경로 추천 제외로 등록하세요."
 }

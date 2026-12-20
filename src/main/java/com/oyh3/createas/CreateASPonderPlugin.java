@@ -97,48 +97,59 @@ public class CreateASPonderPlugin implements PonderPlugin {
         Selection platform = util.select().fromTo(1, 1, 2, 7, 1, 2);
         Selection stations = util.select().position(2, 1, 2).add(util.select().position(6, 1, 2));
         Selection link = util.select().position(2, 2, 2);
+        Selection clock = util.select().position(7, 2, 2);
         Selection board = util.select().fromTo(2, 2, 1, 6, 3, 1);
         Selection train = util.select().fromTo(4, 2, 4, 6, 3, 4);
+        Selection trainDisplay = util.select().position(5, 3, 5);
 
         scene.world().showSection(track, Direction.DOWN);
         scene.world().showSection(platform, Direction.DOWN);
         scene.idle(10);
         scene.world().showSection(stations, Direction.DOWN);
-        scene.overlay().showText(100)
-                .text("Name multi-platform stations with a shared prefix (e.g. Central_1, Central_2) to group via Central_*.")
+        scene.overlay().showText(110)
+                .text("Name multi-platform stations consistently, then group them under Station Tags in Navigator Global Settings.")
                 .pointAt(util.vector().topOf(2, 1, 2))
                 .placeNearTarget()
                 .attachKeyFrame();
-        scene.idle(110);
+        scene.idle(120);
 
         scene.world().showSection(board, Direction.DOWN);
+        scene.world().showSection(clock, Direction.DOWN);
         scene.world().showSection(link, Direction.DOWN);
-        scene.overlay().showText(100)
-                .text("Place a Display Link on the Station and link it to CRN Advanced Displays.")
+        scene.overlay().showText(110)
+                .text("Place a Display Link on the Station and link it to an Advanced Display Block (plus a Train Station Clock).")
                 .pointAt(util.vector().topOf(2, 2, 2))
                 .placeNearTarget()
                 .attachKeyFrame();
-        scene.idle(110);
+        scene.idle(120);
 
         scene.overlay().showText(110)
-                .text("Right-click the Display to choose Static, Platform, Destination, or Departure Board mode.")
+                .text("Right-click the Advanced Display with a Wrench to open settings and pick Platform Display or Departure mode.")
                 .pointAt(util.vector().centerOf(4, 3, 1))
                 .placeNearTarget();
         scene.idle(120);
 
         scene.world().showSection(train, Direction.DOWN);
+        scene.world().showSection(trainDisplay, Direction.SOUTH);
         scene.overlay().showText(110)
-                .text("Important: let scheduled trains run at least 1 full loop + 1-2 stations so CRN records timings.")
-                .pointAt(util.vector().topOf(5, 3, 4))
+                .text("Mount an Advanced Display on the train and set its type to Train Destination or Passenger Information.")
+                .pointAt(util.vector().centerOf(5, 3, 5))
                 .placeNearTarget()
                 .attachKeyFrame();
         scene.idle(120);
 
-        scene.overlay().showText(110)
-                .text("Assign Train Lines & colors in Schedules, blacklist freight trains, and check routes with the Navigator.")
-                .pointAt(util.vector().centerOf(4, 2, 1))
+        scene.overlay().showText(120)
+                .text("Let scheduled trains run at least 1 full loop + 1-2 stations so CRN records timings for boards & Navigator.")
+                .pointAt(util.vector().topOf(5, 3, 4))
+                .placeNearTarget()
+                .attachKeyFrame();
+        scene.idle(130);
+
+        scene.overlay().showText(120)
+                .text("Use Train Blacklist and Station Blacklist in Global Settings to hide freight trains from route suggestions.")
+                .pointAt(util.vector().centerOf(7, 2, 2))
                 .placeNearTarget();
-        scene.idle(120);
+        scene.idle(130);
 
         scene.markAsFinished();
     }
